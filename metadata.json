@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SpeechMaster: FLTRP Cup Coach",
+  "description": "An interactive speech coaching application designed for the FLTRP Cup English Speech Contest, featuring AI-powered speech drafting, pronunciation guidance, and memorization tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
